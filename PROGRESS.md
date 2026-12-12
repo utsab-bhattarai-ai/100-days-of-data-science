@@ -4,3 +4,4 @@
 |-----|------|-------|--------|----------|
 | 1 | 2026-12-10 | Setup, `print`, variables & basic data types | [day-001](days/day-001-setup-variables-data-types/) | |
 | 2 | 2026-12-11 | Numbers, arithmetic & type conversion | [day-002](days/day-002-numbers-arithmetic-type-conversion/) | |
+| 3 | 2026-12-12 | Strings & string methods, f-strings | [day-003](days/day-003-strings-methods-fstrings/) | |
