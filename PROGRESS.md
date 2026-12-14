@@ -6,3 +6,4 @@
 | 2 | 2026-12-11 | Numbers, arithmetic & type conversion | [day-002](days/day-002-numbers-arithmetic-type-conversion/) | |
 | 3 | 2026-12-12 | Strings & string methods, f-strings | [day-003](days/day-003-strings-methods-fstrings/) | |
 | 4 | 2026-12-13 | Lists & list operations | [day-004](days/day-004-lists-list-operations/) | |
+| 5 | 2026-12-14 | Tuples & sets | [day-005](days/day-005-tuples-sets/) | |
