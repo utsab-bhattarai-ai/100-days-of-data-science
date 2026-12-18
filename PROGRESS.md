@@ -9,3 +9,4 @@
 | 5 | 2026-12-14 | Tuples & sets | [day-005](days/day-005-tuples-sets/) | |
 | 6 | 2026-12-16 | Dictionaries | [day-006](days/day-006-dictionaries/) | |
 | 7 | 2026-12-17 | Conditionals (`if` / `elif` / `else`) | [day-007](days/day-007-conditionals/) | |
+| 8 | 2026-12-18 | Loops (`for`, `while`, `range`, `break`, `continue`) | [day-008](days/day-008-loops/) | |
