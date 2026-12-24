@@ -12,3 +12,4 @@
 | 8 | 2026-12-18 | Loops (`for`, `while`, `range`, `break`, `continue`) | [day-008](days/day-008-loops/) | |
 | 9 | 2026-12-20 | Functions, arguments & return values | [day-009](days/day-009-functions-arguments-return-values/) | |
 | 10 | 2026-12-23 | Comprehensions (list, dict, set) | [day-010](days/day-010-comprehensions/) | |
+| 11 | 2026-12-24 | Error handling (`try` / `except`) | [day-011](days/day-011-error-handling/) | |
