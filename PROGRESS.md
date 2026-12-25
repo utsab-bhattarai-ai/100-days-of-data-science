@@ -13,3 +13,4 @@
 | 9 | 2026-12-20 | Functions, arguments & return values | [day-009](days/day-009-functions-arguments-return-values/) | |
 | 10 | 2026-12-23 | Comprehensions (list, dict, set) | [day-010](days/day-010-comprehensions/) | |
 | 11 | 2026-12-24 | Error handling (`try` / `except`) | [day-011](days/day-011-error-handling/) | |
+| 12 | 2026-12-25 | Reading & writing files, CSV & JSON | [day-012](days/day-012-files-csv-json/) | |
